@@ -1,0 +1,6 @@
+{
+  "author": "Popkov Timofey",
+  "language": "C++17",
+  "build": "g++ -O3 mainLB3.cpp hash.cpp -o solution.exe",
+  "run": "solution.exe"
+}
